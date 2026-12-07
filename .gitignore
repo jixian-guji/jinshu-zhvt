@@ -1,0 +1,29 @@
+# LaTeX 编译中间产物
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 底本与证据缓存（现代整理本有版权，可由脚本重生）
+*.txt
+
+# 中间产物：验收期望、解析缓存、字形探针（体积大或可重生）
+*.expect.json
+vols.json
+glyphtest*.*
+pv_*.png
+chk_*.png
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.vscode/
