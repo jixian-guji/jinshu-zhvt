@@ -248,7 +248,10 @@ PREAMBLE = r"""\documentclass{zhvt-classic}
 	\setdynamiccontents * { chapter }
 	{ \color{sealbrown} \vbox { \vskip 8.2pt \hbox to \l__zhvt_shukou_chapter_title_height_dim
 		{ \hfil \fontsize{18pt}{18pt}\selectfont \l__zhvt_title_str \quad \l__zhvt_chapter_title_tl \hfil } } }
-	\setdynamiccontents * { page~number } { \color{sealbrown} \quad \zhnum { page } }
+	% 正文页码：缩至 16pt 并照章题 vbox 锁列位，避免多字页码超长／横向偏移
+	\setdynamiccontents * { page~number }
+	{ \color{sealbrown} \vbox { \vskip 9.2pt \hbox to \l__zhvt_shukou_chapter_title_height_dim
+		{ \hfil \fontsize{16pt}{16pt}\selectfont \zhnum { page } \hfil } } }
 }
 \__zhvt_set_shukou_content:
 \ExplSyntaxOff
